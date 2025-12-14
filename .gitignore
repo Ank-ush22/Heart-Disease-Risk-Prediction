@@ -1,0 +1,23 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Model artifacts (keep final ones only if needed)
+*.pkl
+
+# VS Code
+.vscode/
